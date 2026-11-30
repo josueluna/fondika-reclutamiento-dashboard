@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.2.0",
   "metadata": {
-    "generatedAt": "2026-11-23T11:05:01-06:00",
+    "generatedAt": "2026-11-30T11:21:46-06:00",
     "timezone": "America/Mexico_City",
     "source": "Hira",
     "dimensionSemantics": "vacante_actual_al_generar",
     "cobertura": {
       "desdeEvidencia": "2026-05-11",
-      "hastaEvidencia": "2026-11-13"
+      "hastaEvidencia": "2026-11-27"
     },
     "metricas": [
       "nuevos",
@@ -54,7 +54,7 @@
       },
       "contrataciones": {
         "desdeEvidencia": "2026-05-21",
-        "hastaEvidencia": "2026-11-13"
+        "hastaEvidencia": "2026-11-27"
       }
     },
     "etapasAlCorte": {
@@ -116,11 +116,11 @@
         "fechaCierre": null,
         "metricas": {
           "postulaciones": 254,
-          "activas": 93,
+          "activas": 92,
           "contactados": 194,
           "entrevistados": 50,
           "ofertas": 6,
-          "contrataciones": 15,
+          "contrataciones": 16,
           "feedbackPendiente": null,
           "sinMovimiento7d": null
         },
@@ -130,9 +130,9 @@
           "entrevistaCh": 9,
           "enviadoHm": 1,
           "entrevistaHm": 2,
-          "contratado": 15,
+          "contratado": 16,
           "rechazado": 146,
-          "otros": 8,
+          "otros": 7,
           "fueraDeNuevo": 245
         },
         "etapas": [
@@ -194,12 +194,6 @@
             "id": "custom_stage_18bc7b7b-6e68-48f3-b387-f4bad13710ee",
             "label": "Elaboración de contrato",
             "orden": 10,
-            "cantidad": 1
-          },
-          {
-            "id": "custom_stage_c3023a57-4e26-4cf3-8d45-d8ac449b895d",
-            "label": "Contrato enviado",
-            "orden": 11,
             "cantidad": 1
           }
         ]
@@ -2254,6 +2248,12 @@
       },
       {
         "fecha": "2026-11-13",
+        "metrica": "contrataciones",
+        "vacanteId": "v-8lyzyt",
+        "cantidad": 1
+      },
+      {
+        "fecha": "2026-11-27",
         "metrica": "contrataciones",
         "vacanteId": "v-8lyzyt",
         "cantidad": 1
